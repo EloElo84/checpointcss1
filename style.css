@@ -1,0 +1,78 @@
+/* Style de l'en-tête */
+header {
+    background-color: #0a9acf; /* Couleur de fond */
+    color: white; /* Couleur du texte */
+    padding: 0px 0; /* Espacement intérieur (haut/bas et gauche/droite) */
+    border-radius: 5px 5px 0px 5px;
+}
+
+/* Style de la barre de navigation */
+nav ul {
+    list-style: none; /* Supprime les puces de la liste */
+    margin: 0;
+    padding: 0;
+    display: flex; /* Aligne les éléments en ligne */
+    justify-content: center; /* Centre les éléments horizontalement */
+}
+
+/* Style des éléments de la liste */
+nav ul li {
+    margin: 0 15px; /* Espacement entre les éléments */
+    display: inline;
+ 
+
+}
+
+/* Style des liens */
+nav ul li a {
+    color: white; /* Couleur du texte des liens */
+    text-decoration: none; /* Supprime le soulignement */
+    font-family: roboto; /* Police de caractères */
+    font-size: 30px; /* Taille du texte */
+    padding: 5px 5px 5px; /* Ajoute un espace pour améliorer le clic */
+    transition: color 0.3s ease; /* Animation douce lors du survol */
+}
+
+/* Effet de survol pour les liens */
+nav ul li a:hover {
+    color: #ddd; /* Change la couleur au survol */
+}
+
+/* attribut de class */
+.a0{
+    
+    font-size: 30px;
+    height: 10px; /* Hauteur de la ligne */
+    width: 2px; /* Épaisseur de la ligne */
+    background-color: black; /* Couleur de la ligne */
+    border: none; /* Supprime les bordures par défaut si nécessaire */
+    margin: 0 200px;
+    display: inline-block; /* Permet de définir une hauteur et une largeur */
+}
+    
+
+.a1{
+    color: rgb(115, 115, 132);
+    font-size: 25px;
+    
+}
+
+.a2{
+    color: rgb(164, 204, 215);
+    font-size: 25px;
+}
+
+.a3{
+    color: rgb(115, 115, 132);
+    font-size: 25px;
+}
+.a4{
+    color: rgb(164, 204, 215);
+    font-size: 25px;
+}
+.a5{
+    color:  rgb(115, 115, 132);
+    font-size: 25px;
+}
+
+
